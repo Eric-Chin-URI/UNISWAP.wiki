@@ -8,3 +8,13 @@ Welcome to the UNISWAP wiki!
 
 
 # What is UniSwap?
+
+# What is UniSwap's Purpose?
+
+# What Problem Does UniSwap Solve?
+
+# How Did We Design UniSwap?
+
+# UniSwap's Accomplished Goals?
+
+
