@@ -1,20 +1,12 @@
 Welcome to the UNISWAP wiki!
 
-1. [What is UniSwap?](https://github.com/Eric-Chin-URI/UNISWAP/wiki#what-is-uniswap)
-2. [What is UniSwap's Purpose?](https://github.com/Eric-Chin-URI/UNISWAP/wiki#what-is-uniswaps-purpose)
-3. [What Problem Does UniSwap Solve?](https://github.com/Eric-Chin-URI/UNISWAP/wiki#what-problem-does-uniswap-solve)
-4. [How Did We Design UniSwap?](https://github.com/Eric-Chin-URI/UNISWAP/wiki#how-did-we-design-uniswap)
-5. [How Does UniSwap Accomplished Goals?](https://github.com/Eric-Chin-URI/UNISWAP/wiki#uniswaps-accomplished-goals)
+1. [What is UNISWAP?](https://github.com/Eric-Chin-URI/UNISWAP/wiki#what-is-uniswap)
+
 
 
 # What is UniSwap?
 
-# What is UniSwap's Purpose?
+UniSwap is a free Android OS application tailored for college students and users seeking a secure platform for bartering items, goods, or services. With UniSwap's robust messaging capabilities and location meeting finalization resources, this simplifies communication and ensures accomplished trades in a seamless and secure environment. Join the UniSwap Community on the Google Play Store for worry-free bartering!
 
-# What Problem Does UniSwap Solve?
-
-# How Did We Design UniSwap?
-
-# How Does UniSwap Accomplished Goals?
 
 
