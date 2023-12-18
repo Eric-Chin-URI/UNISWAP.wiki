@@ -19,7 +19,7 @@ The inspiration for UNISWAP originates from our collective experiences in colleg
 
 # The Design of UNISWAP
 
-## Money-Free Bartering
+### Money-Free Bartering
 
 
 
