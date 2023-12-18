@@ -1,6 +1,8 @@
 # Application Workflow
 
+
 <Some Visio Image>
+
 
 # Database Schema Representation
 
