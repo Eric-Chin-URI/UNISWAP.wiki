@@ -4,6 +4,7 @@ Welcome to the UNISWAP wiki!
 
 
 1. [What is UNISWAP?](https://github.com/Eric-Chin-URI/UNISWAP/wiki#what-is-uniswap)
+2. [Our Idea](https://github.com/Eric-Chin-URI/UNISWAP/wiki#our-idea)
 
 
 
@@ -13,7 +14,7 @@ UNISWAP is a free Android OS application tailored for college students and users
 
 # Our Idea
 
-The inspiration of UNISWAP originates from our collective experiences in college, recognizing the challenges of students and other users may encounter when acquiring essential goods and services. Motivated these experiences, our idea is to alleviate financial burdens amongst current users by making UNISWAP a valuable and reliable platform for users. UNISWAP is far from just any ordinary idea; our solution through UNISWAP is to support our users in seeking an alternative to the traditional process of purchasing new items. Our community is focused on bartering, aiming to create a safe space where individuals can exchange goods and services, and eliminating the necessity of spending money.
+The inspiration for UNISWAP originates from our collective experiences in college, recognizing the challenges that students and other users may encounter when acquiring essential goods and services. Motivated by these experiences, our idea is to alleviate financial burdens amongst current users by making UNISWAP a valuable and reliable platform for users. UNISWAP is far from just any ordinary idea; our solution through UNISWAP is to support our users in seeking an alternative to the traditional process of purchasing new items. Our community is focused on bartering, aiming to create a safe space where individuals can exchange goods and services and eliminate the necessity of spending money.
 
 
 
