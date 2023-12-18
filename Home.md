@@ -1,6 +1,6 @@
 Welcome to the UNISWAP wiki!
 
-![uniswap_logo_transparent](https://github.com/Eric-Chin-URI/UNISWAP/assets/113198869/ad3348f3-a883-4cde-a89c-8cd586a7a0f8)
+![uniswap_img](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/uniswap_img.png)
 
 
 1. [What is UNISWAP?](https://github.com/Eric-Chin-URI/UNISWAP/wiki#what-is-uniswap)
