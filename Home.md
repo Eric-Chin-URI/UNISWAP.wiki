@@ -7,10 +7,13 @@ Welcome to the UNISWAP wiki!
 
 
 
-# What is UniSwap?
+# What is UNISWAP?
 
-UniSwap is a free Android OS application tailored for college students and users seeking a secure platform for bartering items, goods, or services. With UniSwap's robust messaging capabilities and location meeting finalization resources, this simplifies communication and ensures accomplished trades in a seamless and secure environment. Join the UniSwap Community on the Google Play Store for worry-free bartering!
+UNISWAP is a free Android OS application tailored for college students and users seeking a secure platform for bartering items, goods, or services. With UNISWAP's robust messaging capabilities and location meeting finalization resources, this simplifies communication and ensures accomplished trades in a seamless and secure environment. Join the UNISWAP Community on the Google Play Store for worry-free bartering!
 
+# Our Idea
+
+The inspiration of UNISWAP originates from our collective experiences in college, recognizing the challenges of students and other users may encounter when acquiring essential goods and services. Motivated these experiences, our idea is to alleviate financial burdens amongst current users by making UNISWAP a valuable and reliable platform for users. UNISWAP is far from just any ordinary idea; our solution through UNISWAP is to support our users in seeking an alternative to the traditional process of purchasing new items. Our community is focused on bartering, aiming to create a safe space where individuals can exchange goods and services, and eliminating the necessity of spending money.
 
 
 
