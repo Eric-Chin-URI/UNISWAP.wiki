@@ -1,1 +1,0 @@
-this is what a new page looks like
