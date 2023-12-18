@@ -20,6 +20,16 @@ The inspiration for UNISWAP originates from our collective experiences in colleg
 # The Design of UNISWAP
 
 ### Money-Free Bartering
+UNISWAP changes the bartering experience by eliminating the need for monetary transactions. All users can trade amongst others without the reliance on currencies while promoting a cost-free exchange of goods and services.
+
+### Reliable Messaging Platform
+The core of UNISWAP is facilitating and managing communications among users. The platform provides a seamless and user-friendly messaging system, allowing others to discuss trade details, handle personal bartering terms and conditions, and build user trust.
+
+### Safe Trading Environment
+The platform assists trading parties in finalizing trades by providing recourses for acknowledging trade meeting locations mutually agreed upon by both parties.
+
+### Our Goal For Optimization
+UNISWAP aims to improve and optimize the way current-day individuals trade with others. Our applications foster a community focused on efficient bartering, determined to change the future of bartering and have resources accessible to all users with smart devices.
 
 
 
