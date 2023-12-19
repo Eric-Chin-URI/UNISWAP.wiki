@@ -355,23 +355,43 @@ Given a number (usually a date component) and length, this function adds leading
 
 # Trade Agreement Screen
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeAgreement_img1.PNG)
+![When Trade Agreement Opens](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeAgreement_img1.PNG)
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeAgreement_img2.PNG)
+When the Trade Agreement Screen opens, the meet location, meet date, meet time, sender username and receiver username are updated using the specified object containing trade info in Firebase. If the user who received the final trade request opens the screen, they see the Accept and Reject buttons. Otherwise, those buttons are hidden. 
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeAgreement_img3.PNG)
+![Gets sender items](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeAgreement_img6.PNG)
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeAgreement_img4.PNG)
+This function lists the items the sender of the final offer wants to give. It updates a Data Viewer List to display the items on the screen.
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeAgreement_img5.PNG)
+![Gets receivers items](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeAgreement_img7.PNG)
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeAgreement_img6.PNG)
+This function lists the items the sender of the final offer wants to receive from the other user. It updates the second Data Viewer List to display the items on the screen.
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeAgreement_img7.PNG)
+![When Rejected Clicked](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeAgreement_img5.PNG)
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeAgreement_img8.PNG)
+When the Reject button is clicked, the trade gets removed from the list of current trades for both users. The details for that offer in Firebase also get updated with all current information.
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeAgreement_img9.PNG)
+![When Accepted Clicked](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeAgreement_img2.PNG)
+
+When the accepted button is clicked, it sets the final offer to accepted in Firebase, unlists all items, closes all other offers connected to those items, and moves the Trade information from current trades to past trades. The user is then taken back to their profile.
+
+![Unlist all Items](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeAgreement_img8.PNG)
+
+`unlist_all_items` sets the success boolean to true for all items that have been traded. This success boolean is used throughout the app. When an item is unlisted:  
+* Users can no longer accept and reject offers connected to those posts (Response Offers and Conversation Screen)
+* Users can no longer make offers for items connected to those posts (Response Offers)
+* Those items will no longer show up as an option in the Send Finalization screen
+* The items will no longer show up on the Home page
+* Conversations in the My Messages screen will be labeled as closed
+* The post in the user profile will be marked as "Traded"
+
+![Close all offers](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeAgreement_img3.PNG)
+
+After an item is traded, this function marks all conversations connected to traded items as "Closed". All Trade Agreement requests sent by other users for the traded items are discarded.
+
+![Update info for Trade Screen](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeAgreement_img9.PNG)
+
+Updates Firebase to move this trade from current trades to past trades.
 
 # Home Screen
 
