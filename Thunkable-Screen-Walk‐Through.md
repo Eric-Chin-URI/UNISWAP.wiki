@@ -385,15 +385,30 @@ This function will delete all current trades in the table and repopulate a newer
 
 # My Message Screen
 
+## Image 1:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/MyMessages_img1.PNG)
 
+When a message is clicked by a user the variables ```Post_Details``` and ```Offer_Details``` are obtained from the ```My Messages - Conversations``` table. Then the application will redirect to the ```Conversation Screen```.
+
+## Image 2:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/MyMessages_img2.PNG)
 
+When the ```My Messages``` screen opens, the screen will show all current messages that are populated from the ```populateMessages``` function.
+
+## Image 3:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/MyMessages_img3.PNG)
 
+The function ```populateMessages``` will delete all current rows within the ```My Messages - Conversations``` table and repopulate and updated version based on the ```post_details``` and ```offer_details```.
+
+## Image 4:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/MyMessages_img4.PNG)
 
+This function will be deleting all past trades from the current table. The function will iterate through the Real-Time Database which will show the past trades from the ```whichUsername``` function within a new table.
+
+## Image 5:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/MyMessages_img5.PNG)
+
+The function ```openOrClosed``` determines whether a post is opened or closed of the JSON object's property value, ```success``` or ```rejected```.
 
 # User Profile Screen
 
