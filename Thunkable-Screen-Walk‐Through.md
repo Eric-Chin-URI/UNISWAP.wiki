@@ -1,7 +1,35 @@
-# Sign In Screen
+# Sign-In/Sign-Out Screen
 
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/SignInScreen_img1.PNG)
 
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/SignInScreen_img2.PNG)
 
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/SignInScreen_img3.PNG)
+
+# Create Profile Screen
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ProfileCreate_img1.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ProfileCreate_img2.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ProfileCreate_img3.PNG)
+
+# Take Photo Screen
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TakePhoto_img1.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TakePhoto_img2.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TakePhoto_img3.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TakePhoto_img4.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TakePhoto_img5.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TakePhoto_img6.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TakePhoto_img7.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TakePhoto_img8.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TakePhoto_img9.PNG)
