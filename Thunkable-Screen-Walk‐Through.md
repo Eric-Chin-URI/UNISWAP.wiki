@@ -192,3 +192,18 @@
 
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeAgreement_img9.PNG)
 
+# Home Screen
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/HomeScreen_img1.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/HomeScreen_img2.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/HomeScreen_img3.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/HomeScreen_img4.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/HomeScreen_img5.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/HomeScreen_img6.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/HomeScreen_img7.PNG)
