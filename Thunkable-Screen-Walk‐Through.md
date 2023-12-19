@@ -192,11 +192,22 @@ This block of code navigates the user to the ```Conversation Screen```
 ## Image 14:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ResponseOffers_img15.PNG)
 
+This block of code handles when a user accepts a trade
+
+## Image 15:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ResponseOffers_img16.PNG)
 
+This block of code handles button visibility based on the application's workflow.
+
+## Image 16:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ResponseOffers_img17.PNG)
 
+This block of code creates a row within the response offer table of the users information and values from a conversation between users.
+
+## Image 17:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ResponseOffers_img18.PNG)
+
+The block of code handles making an offer between users. The function saves the values from user's input that is passed to ```add_offer_to_DV``` and the screen is refreshed.
 
 # Conversation Screen
 
