@@ -7,6 +7,7 @@
 # Database Schema Representation
 
 `
+
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
 
