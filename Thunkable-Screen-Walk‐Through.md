@@ -412,25 +412,55 @@ The function ```openOrClosed``` determines whether a post is opened or closed of
 
 # User Profile Screen
 
+## Image 1: 
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/UserProfile_img1.PNG)
 
+Here is showing variables being initialized in the ```User Profile Screen```.
+
+## Image 2:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/UserProfile_img2.PNG)
 
+This block of code shows when the screen ```Opens```, the loading symbol is shown and the ```populateUserProfile``` is called.
+
+## Image 3:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/UserProfile_img3.PNG)
 
+The block of code shows if the settings button in the bottom ribbon is clicked, it will redirect the user to the ```Settings``` screen.
+
+## Image 4:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/UserProfile_img4.PNG)
 
+The block of code shows if the add post button in the bottom ribbon is clicked, it will redirect the user to the ```Take Photo``` screen.
+
+## Image 5:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/UserProfile_img5.PNG)
 
+This block of code shows if the user were to click on an item on their profile screen, the item will be access from the ```User Profile - Listings``` and will redirect the user to the ```View Post``` screen.
+
+## Image 6:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/UserProfile_img6.PNG)
 
+The block of code will set the availability of a specific item as, ```Traded!```.
+
+## Image 7:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/UserProfile_img7.PNG)
 
+This block of code will iterate through ```User Profile - Listings``` table and refresh the data from the Real-Time Database. This is reupload all updated trades and values incase of changes.
+
+## Image 8:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/UserProfile_img8.PNG)
 
+This block of code calls functions ```updateHeader``` and ```addUserPosts``` when populating the user profile screen when it opens.
+
+## Image 9:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/UserProfile_img9.PNG)
 
+This block of code updates the header of the user profile screen. The user profile picture (```UP_Img_Pfp```) and username (```UP_label_Username```) that can retrieved from the Real-Time Database.
+
+## Image 10:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/UserProfile_img10.PNG)
+
+This function ```addUserPosts``` handles adding all user post from the Real-Time Database of the specific user. The posts are retrieved from the user's ```user_ID``` in a newer table to ensure all posts and values are the most up to date.
 
 # Settings Screen
 
