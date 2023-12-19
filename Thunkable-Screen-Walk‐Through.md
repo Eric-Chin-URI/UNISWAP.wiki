@@ -464,21 +464,37 @@ This function ```addUserPosts``` handles adding all user post from the Real-Time
 
 # Settings Screen
 
+## Image 1: 
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/SettingsScreen_img1.PNG)
 
+When the settings screen opens, the main group ```Settings_Group_Main``` is visible to users and ```Settings_Group_PasswordReset``` is hidden.
+
+## Image 2:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/SettingsScreen_img2.PNG)
 
+This block of code handles signing out of your account and the user is redirected to the ```Sign In``` screen.
+
+## Image 3:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/SettingsScreen_img3.PNG)
 
+When the settings screen opens, the main group ```Settings_Group_Main``` is hidden to users and ```Settings_Group_PasswordReset``` is visible.
+
+## Image 4:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/SettingsScreen_img4.PNG)
 
+The block of code shows a button action to disables in a label that the action works, "Dark Mode Works"
+
+## Image 5:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/SettingsScreen_img5.PNG)
 
+The block of code shows the groups ```Settings_Group_Main``` and ```Settings_Group_PasswordReset``` change visibility and a description is posted into the label showing the button action works.
+
+## Image 6:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/SettingsScreen_img6.PNG)
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/SettingsScreen_img7.PNG)
+This block of code shows button ```Settings_Button_ReportBug``` button action works by the description label printing "The issue has been made.
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/SettingsScreen_img8.PNG)
-
+## Image 7:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/SettingsScreen_img9.PNG)
 
+This block of code will delete the user from the Firebase Real-Time Database.
