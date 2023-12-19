@@ -224,3 +224,14 @@
 
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeScreen_img7.PNG)
 
+# My Message Screen
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/MyMessages_img1.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/MyMessages_img2.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/MyMessages_img3.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/MyMessages_img4.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/MyMessages_img5.PNG)
