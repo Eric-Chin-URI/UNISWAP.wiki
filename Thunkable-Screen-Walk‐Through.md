@@ -211,37 +211,101 @@ The block of code handles making an offer between users. The function saves the 
 
 # Conversation Screen
 
+## Image 1:
+
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen_img1.PNG)
+
+These variables are used to track messaging row IDs and a boolean that indicates whether the screen is loading incoming messages or not.
+
+## Image 2:
 
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen_img2.PNG)
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen_img3.PNG)
+When the Conversation Screen opens, the directory with all messages pertaining to the selected conversation is store in `cloud_post_dir`. This directory is obtained by getting IDs from the conversation's post and offer details. Then, the other user's username and profile picture are displayed at the top of the screen, the existing messages are loaded, and the navigation to Send Finalization/Trade Agreement is set. As long as this screen is open, it will constantly check whether there are new messages from the other user to load.
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen_img4.PNG)
+## Image 3:
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen_img5.PNG)
+![Add existing messages](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen_img4.PNG)
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen_img6.PNG)
+`populateMessages` adds existing messages for a particular item offer to a Data Viewer List to display to the screen. It calls the refresh function to style the messages and refresh the display.
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen_img7.PNG)
+## Image 4:
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen_img8.PNG)
+![Styles messages](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen_img12.PNG)
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen_img9.PNG)
+`styleMessages` loops through the messages and sets whether newly added messages should be aligned to the left or right according to which user sent the messaged. If new messages have been added, then this function also scrolls to the bottom to show them.
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen_img10.PNG)
+## Image 5:
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen_img11.PNG)
+![When send button clicked](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen_img3.PNG)
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen_img12.PNG)
+When the send message button is clicked, it ensures the text input isn't empty before storing the new message in Firebase. Then, it empties the text input.
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen_img13.PNG)
+## Image 6:
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen_img14.PNG)
+![Creates new message in DVL](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen_img11.PNG)
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen_img15.PNG)
+This creates a new row in the Data Viewer List to display a new incoming or outgoing message. New messages are stored in Firebase. It calls the refresh function to style and refresh the messages.
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen_img16.PNG)
+## Image 7:
+
+![Checks for incoming messages](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen_img5.PNG)
+
+`isIncomingMessage` returns true if the message is incoming (from the other user) and false if the new message was outgoing (just sent from the current user).
+
+## Image 8:
+
+![Refreshes DVL with new messages](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen_img13.PNG)
+
+`refresh` sets the loading icon to visible while the app finishes creating rows in the Data Viewer List from new Firebase messages and styling the messages.
+
+## Image 9:
+
+![Adds conversation to messages](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen_img10.PNG)
+
+This function adds a conversation to the master list of all Messages belonging to each user once the first message is sent. 
+
+## Image 10:
+
+![Sets the trade button's purpose](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen_img6.PNG)
+
+This function disables the trade button when the item has already been traded or when the offer has been rejected. It enables the trade button when either user has sent a trade finalization request or when either party has the option to do so.
+
+## Image 11:
+
+![Enables the trade button](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen_img8.PNG)
+
+This enables the trade button, setting the button's color to black, and sets the button's text to the trade's status.
+
+## Image 12:
+
+![Disables the trade button](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen_img7.PNG)
+
+This disables the trade button, setting the button's color to gray, and sets the button's text to the trade's status.
+
+## Image 13:
+
+![Decides where trade button takes you](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen_img14.PNG)
+
+When the trade button is clicked and enabled, it sends the user to the Send Finalization form if no final offer has been made by either party. Otherwise, the user is sent to the Trade Agreement whether the final offer has been accepted or not.
+
+## Image 14:
+
+![Decides which user to display at top](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen_img15.PNG)
+
+`setUserInfo` displays the username and profile image of the other user in the conversation.
+
+## Image 15:
+
+![Gets the current date in the YYYYMMDDHHMMSS format](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen_img16.PNG)
+
+`getDate` outputs the current date as text in the YYYYMMDDHHMMSS format.
+
+## Image 16:
+
+![Adjusts the length of a number](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen_img9.PNG)
+
+Given a number (usually a date component) and length, this function adds leading zeros until the number reaches the given length. 
 
 # Send Finalization Screen
 
