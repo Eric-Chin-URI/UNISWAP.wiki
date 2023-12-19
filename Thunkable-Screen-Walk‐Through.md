@@ -34,23 +34,50 @@ The functions ```getDate``` and ```adjustNumLemgth``` are helper functions to ad
 
 # Take Photo Screen
 
+## Image 1:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TakePhoto_img1.PNG)
 
+Here shows when the ```Take Photo``` screen opens, the ```list_photos_in_post``` will be empty. The app variables ```list_photos_in_post``` is initialized to an empty list and the ```tp_photo_index``` is 0.
+
+## Image 2:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TakePhoto_img2.PNG)
 
+This function is redirecting the user to add a description for their post at the ```Add Description``` screen.
+
+## Image 3:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TakePhoto_img3.PNG)
 
+When the user open their camera through the app, the blocks of code is allowing the user to post up to 5 photos. These photos are stored as ```url``` addresses in a list which are inserted at every available index within the list ```list_photos_in_post```.
+
+## Image 4:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TakePhoto_img4.PNG)
 
+This block of code allows the user to manually upload up to 5 photos from the device's photo library. Each manually added photo is saved at a new index within the restraint of a 5 photo limit.
+
+## Image 5:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TakePhoto_img5.PNG)
 
+These blocks of code is showing handling certain buttons being viewed when the links a photo from their device or provides a photo link from user input. The function ```validImageURL``` is a helper function that returns ```true``` when the url is valid.
+
+## Image 6:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TakePhoto_img6.PNG)
 
+When the user decides to "drop" of remove a picture from their list, the function is bounds checking the list to ensure their is an image within a specific index and updates the size of the list.
+
+## Image 7:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TakePhoto_img7.PNG)
 
+This button handles moving leftwards within the list of 5 photos.
+
+## Image 8:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TakePhoto_img8.PNG)
 
+This button handles moving rightwards within the list of 5 photos.
+
+## Image 9:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TakePhoto_img9.PNG)
+
+The helper function ```update_index``` helps manage the current position within the list ```tp_photo_index``` within the length of the list ```list_photos_in_post```.
 
 # Add Description Screen
 
