@@ -311,19 +311,40 @@ The block of code handles making an offer between users. The function saves the 
 
 # Home Screen
 
+## Image 1:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/HomeScreen_img1.PNG)
 
+This shows variables being initialized on the ```Home Screen```.
+
+## Image 2:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/HomeScreen_img2.PNG)
 
+The block of code shows when the Home screen opens the function ```get_feed```.
+
+## Image 3:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/HomeScreen_img3.PNG)
 
+The block of code handles viewing an individual post from the ```Home Feed List``` table.
+
+## Image 4:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/HomeScreen_img4.PNG)
 
+This function handles populating the table feed on the screen. The function determines within all users in the Real-Time Database based on the user's profile ```private_profile``` condition  and the user's post is not ```null```. In addition to the value from the ```valid_post``` function, a post is inserted via a new row in the table.
+
+## Image 5:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/HomeScreen_img5.PNG)
 
+This block of code determines whether a post is valid within the Real-Time Database. The code is able to obtain the property values from each user if there are no photos, a ```item_post_id``` is contains ```blob```, ```nulll```, or the ```success``` value is unsuccessful the function will return ```false```. Otherwise, the function will return ```true```.
+
+## Image 6:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/HomeScreen_img6.PNG)
 
+The function ```format_offers``` will return the number of offers for a specific post.
+
+## Image 7:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/HomeScreen_img7.PNG)
+
+The function formats the date and returns the concatenated value.
 
 # Trade Screen
 
