@@ -1,14 +1,17 @@
 # Sign-In/Sign-Out Screen
 ## Image 1:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/SignInScreen_img1.PNG)
+
 The above shows stored variables ```email``` and ```password```; these stored values are stored and handled during the app's runtime. The app variables ```session email```, ```currentlySigningUp```, and ```userID``` are values stored with the downloaded app that will always be saved. When ```Sign In Opens```, the variable ```currentlySigningUp``` boolean value is false because the Sign-In Screen is designed for new users to create an account when the application launches. But, current users are required to swap to "Sign In Instead," handled by the ```swap``` function. This button action swaps the screen for the current user to sign in with their email address and password.
 
 ## Image 2:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/SignInScreen_img2.PNG)
+
 The sign-in function block that handles the Google Firebase account verification is called when signing in. The Firebase integrated block first checks for any errors; if so, the label presents the error. If the account still needs to be verified via email, the label will tell the user to verify their email account. Based on the slider "Save your information?", the email and password of the user will be stored locally on the device and will be remembered at their next sign-in. Variable ```session email``` is set to the user's ```email input``` when signing in, ```userID``` is set to Firebase's generated ```user id``` that is a unique identifier for the user, and ```newSignIn``` is set to true. According to these three values, an if statement is necessary to see if the location within the Real-Time Database of the user's ```Users/userID``` and ```Users/userID/user_agreement``` is equal to null and false to ensure the user agrees to UNISWAP's terms and agreements. However, current users would be redirected to the ```Home``` screen.
 
 ## Image 3:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/SignInScreen_img3.PNG)
+
 New users' information is handled in the Sign-In Screen's ```sign up``` function. First, This function determines whether the ```password``` and ```confirm_password``` values are not the same, presenting an error through a label on the screen. But, if the password does match, the Firebase sign-up block is used with the parameters of the ```email_input``` and ```password```. Within the Firebase block, an error message will be presented on the screen if there is an error in Firebase when signing up. But, when the sign-up is successful, and the email is created, the email and password values will be stored on the device, and the user will be notified to verify their account via email. 
 
 # Create Profile Screen
