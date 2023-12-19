@@ -1,8 +1,8 @@
 # Application Workflow
 
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/visio_img1.PNG)
 
-<Some Visio Image>
-
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/visio_img2.PNG)
 
 # Database Schema Representation
 
