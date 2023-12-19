@@ -348,19 +348,40 @@ The function formats the date and returns the concatenated value.
 
 # Trade Screen
 
+## Image 1:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeScreen_img1.PNG)
 
+Here should variables being initialized.
+
+## Image 2:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeScreen_img2.PNG)
 
+This block of code handles when the screen opens during runtime. The code during runtime will check for all current trades within ```cloud_post_dir``` ```current/``` for a specific user. The trades will be populated through the function ```populateCurrentTrades```.
+
+## Image 3:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeScreen_img3.PNG)
 
+This block of code obtains the ```Post_Details``` and ```Offer_Details``` from the JSON Real-Time Database from the current trades table and redirects the user to the ```Trade Agreement``` screen.
+
+## Image 4:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeScreen_img4.PNG)
 
+This block of code obtains the ```Post_Details``` and ```Offer_Details``` from the JSON Real-Time Database from the past trades table and redirects the user to the ```Trade Agreement``` screen.
+
+## Image 5:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeScreen_img5.PNG)
 
+This function is retrieving the username of the other user within the trade. This is based on the value of the ```userID``` which the function will be returning the other recipient in the trade.
+
+## Image 6:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeScreen_img6.PNG)
 
+This function will be deleting all past trades from the current table. The function will iterate through the Real-Time Database which will show the past trades from the ```whichUsername``` function within a new table.
+
+## Image 7:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeScreen_img7.PNG)
+
+This function will delete all current trades in the table and repopulate a newer table of current trades. The table is iterated amongst all users in the ```cloud_post_dir``` ```current/```. 
 
 # My Message Screen
 
