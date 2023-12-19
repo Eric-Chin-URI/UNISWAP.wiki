@@ -81,17 +81,34 @@ The helper function ```update_index``` helps manage the current position within 
 
 # Add Description Screen
 
+## Image 1:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/AddDescription_img1.PNG)
 
+The code above shows app variables ```item_post_ID```, ```cloud_post_dir```, and ```item_post_date``` all equal to ```null```. The ```AD_Btn_Info_Open``` and ```AD_Btn_Info_Close``` are button action functions which handle group ```AD_Info``` being visible on the screen.
+
+## Image 2:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/AddDescription_img2.PNG)
 
+The block of code is setting parameters for the five photos (0-4) which each photo is width to ```300```.
+
+## Image 3:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/AddDescription_img3.PNG)
 
+The block of code is a button when setting the title for the user's post. If the input within the screen has an ```empty``` value, the device will vibrate.
+
+## Image 4:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/AddDescription_img4.PNG)
 
+The block of code handles the process of publicly posting on the app. The post call function ```getDate```is stored in variable ```item_post_date```. The post's ```item_post_ID``` is stored as the concatenation of ```userID``` and ```item_post_date```. The location of the post will be stored within the Real-Time Database in ```/Users/userID/user_posts/item_post_ID/```. Then, the post's title, list of image(s), posting date, description, current offer count, and successful trade value are saved. A table makes each post by a user a row within a table. This table is used to organize the way users see other posts on the platform. Finally, after the post has been made, the app redirects the user to the ```User Profile``` screen. 
+
+## Image 5:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/AddDescription_img5.PNG)
 
+The function ```getDate``` is used to get the current time.
+
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/AddDescription_img6.PNG)
+
+The function ```adjustNumLemgth``` is adjust the length of a number based on some value parameter. The value from this function is returned to the ```getDate``` function.
 
 # View Post Screen
 
