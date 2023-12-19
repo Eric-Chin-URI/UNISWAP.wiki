@@ -309,49 +309,93 @@ Given a number (usually a date component) and length, this function adds leading
 
 # Send Finalization Screen
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img1.PNG)
+![Variables](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img1.PNG)
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img2.PNG)
+Initializes all variables that will store trading and loading information.
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img3.PNG)
+![When Send Finalization Opens](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img2.PNG)
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img4.PNG)
+When Send Finalization opens, `get_receiver_ID` is called to get the other users ID. All rows are deleted from relevant data sources to ensure no unwanted information is displayed anywhere.
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img5.PNG)
+![Gets other user's ID](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img6.PNG)
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img6.PNG)
+`get_receiver_ID` returns the userID of the other user the current user is sending the final offer to. It does so by checking whether the current user is the original poster or the response poster, then sets the ID to the other userID.
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img7.PNG)
+![When edit item offer is clicked](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img11.PNG)
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img8.PNG)
+When the edit button is clicked, a layout containing two data viewers is marked visible. These data viewers are loaded with the items of the sender of the final offer and the receiver. If either user does not have a post, a label stating so will be marked visible.
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img9.PNG)
+![Get sender items](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img14.PNG)
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img10.PNG)
+This function gets the senders items, that haven't already been traded, and loads the first data viewer with them.
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img11.PNG)
+![When sender item selected](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img13.PNG)
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img12.PNG)
+When a sender item is selected, the plus symbol besides the post is set to a minus symbol to denote its successful selection. The opposite occurs when deselecting the item.
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img13.PNG)
+![Gets receiver items](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img18.PNG)
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img14.PNG)
+This function gets the receiver's items, that haven't already been traded, and loads the second data viewer with them.
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img15.PNG)
+![When receiver item selected](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img17.PNG)
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img16.PNG)
+When a receiver item is selected, the plus symbol besides the post is set to a minus symbol to denote its successful selection. The opposite occurs when deselecting the item.
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img17.PNG)
+![When done adding items](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img12.PNG)
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img18.PNG)
+When the done button is selected, the layout containing the data viewers is set to invisible.
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img19.PNG)
+![When date picked](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img19.PNG)
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img20.PNG)
+When a date is picked from the date input, it checks whether the date selected was valid. If so, it sets the date label's text to "Invalid Date". If the time selected already occurred at the selected date, the time label's text is set to "Time No Longer Valid".
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img21.PNG)
+![Checks if date picked is valid](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img20.PNG)
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img22.PNG)
+Checks if date picked in the Date Input is valid by comparing it to the current date. Returns true if it's the current or some future date.
+
+![Gets the date in the format YYYYMMDDHHMMSS](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img22.PNG)
+
+Returns the current date in text in the format YYYYMMDDHHMMSS.
+
+![Adjusts a number's length](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img21.PNG)
+
+Given some number and length, this function returns the number as text with leading zeros until it becomes the inputted length.
+
+![When the Slider value changes](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img8.PNG)
+
+When the slider value changes, it sets the sf_meet_time text to the time if it's a valid time. Otherwise, it sets the text to "Invalid Time".
+
+![Sets slider to a time according to value](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img15.PNG)
+
+This function sets the slider text to a time (in the format "HH:MM AM") according to the value.
+
+![Checks if selected time is valid](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img16.PNG)
+
+This function checks whether the slider's time value has already taken place in the date selected.
+
+![When Location Button Clicked](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img3.PNG)
+
+When the location button is clicked, the layout containing location selection information is set to visible.
+
+![When Location Selected](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img4.PNG)
+
+When a location is selected from the Data Viewer List, the label in the location layout is set to the address of this location. Then, the Confirmation button is set to visible.
+
+![When Location Confirmed](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img5.PNG)
+
+When the confirmation button in the location layout is clicked, it sets the layout's visibility to false as well as the button itself.
+
+![When the send button is clicked](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img9.PNG)
+
+When the send button is clicked, it calls the `validate_request` function to check whether all information entered was valid (items, date, time, location). If it isn't, nothing happens. If it is, it generates a trade ID for the final offer and creates a "finalize_info" object within the particular item_offer. This object contains the user ID's of the sender and receiver, the post IDs of the sender and receiver items, the meet location, meet date and meet time.
+
+![Checks if request is valid](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img7.PNG)
+
+Checks if all information inputted into the screen is valid. This includes checking whether a location, valid time, valid date and at least one item for both users have been selected. If so, it returns true. If not, it returns false.
+
+![Adds offer to trades](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img10.PNG)
+
+All information pertaining to this post and final offer request is stored in Firebase under User/<USER_ID>/trades/current/<TRADE_ID>/. This information can later be viewed in the Trade Screen of both users.
 
 # Trade Agreement Screen
 
