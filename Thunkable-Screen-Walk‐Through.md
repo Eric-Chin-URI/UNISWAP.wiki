@@ -53,3 +53,9 @@
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ViewPost_img1.PNG)
 
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ViewPost_img2.PNG)
+
+# Response Offers Screen
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ResponseOffers_img1.PNG)
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ResponseOffers_img1.PNG)
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ResponseOffers_img1.PNG)
