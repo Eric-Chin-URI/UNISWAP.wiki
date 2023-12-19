@@ -4,6 +4,8 @@
 
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/visio_img2.PNG)
 
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/visio_img3.PNG)
+
 # Database Schema Representation
 
 ```{
