@@ -5,10 +5,12 @@
 
 The above diagram shows the intended workflow of UNISWAP's sign-in to create a trade message. When signing into UNISWAP, our application can check the user's sign-in information with the Google Firebase Backend. Based on the current users in the Real-Time Database, Firebase will either provide an error message or allow the user to proceed to the Home Screen. The user will be able to see other public trades from users, and at any time, the user can create a message conversation with the selected user.
 
+## Backend Visualization 
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/visio_img2.PNG)
 
 Above is a more detailed diagram of how Google Firebase is able to verify a user's credentials when signing in.
 
+## Workflow 2:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/visio_img3.PNG)
 
 Once a trade message is created between two users, either user can decline the trade at any time. A conversation is created between the two interested users if the selected user agrees to the trade. During their conversation, a user can make a Finalization Request, which can be declined, and a new Finalization Request can be made based on improved request criteria. Once both users agree on the Finalization Request, the trade is completed.
