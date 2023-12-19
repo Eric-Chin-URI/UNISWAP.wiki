@@ -172,7 +172,7 @@
 
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img22.PNG)
 
-# Trade Agreement
+# Trade Agreement Screen
 
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeAgreement_img1.PNG)
 
