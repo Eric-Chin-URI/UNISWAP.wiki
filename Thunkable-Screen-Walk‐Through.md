@@ -207,3 +207,20 @@
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/HomeScreen_img6.PNG)
 
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/HomeScreen_img7.PNG)
+
+# Trade Screen
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeScreen_img1.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeScreen_img2.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeScreen_img3.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeScreen_img4.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeScreen_img5.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeScreen_img6.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeScreen_img7.PNG)
+
