@@ -33,3 +33,18 @@
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TakePhoto_img8.PNG)
 
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TakePhoto_img9.PNG)
+
+# Add Description Screen
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/AddDescription_img1.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/AddDescription_img2.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/AddDescription_img3.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/AddDescription_img4.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/AddDescription_img5.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/AddDescription_img6.PNG)
+
