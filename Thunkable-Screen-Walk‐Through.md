@@ -14,7 +14,7 @@ The sign-in function block that handles the Google Firebase account verification
 
 New users' information is handled in the Sign-In Screen's ```sign up``` function. First, This function determines whether the ```password``` and ```confirm_password``` values are not the same, presenting an error through a label on the screen. But, if the password does match, the Firebase sign-up block is used with the parameters of the ```email_input``` and ```password```. Within the Firebase block, an error message will be presented on the screen if there is an error in Firebase when signing up. But, when the sign-up is successful, and the email is created, the email and password values will be stored on the device, and the user will be notified to verify their account via email. 
 
-![Back To Top](https://github.com/Eric-Chin-URI/UNISWAP/wiki)
+![Back To Top](https://github.com/Eric-Chin-URI/UNISWAP/wiki/Thunkable-Screen-Walk%E2%80%90Through#sign-insign-out-screen)
 
 # Create Profile Screen
 
