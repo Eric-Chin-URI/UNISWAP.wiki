@@ -48,3 +48,8 @@
 
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/AddDescription_img6.PNG)
 
+# View Post Screen
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ViewPost_img1.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ViewPost_img2.PNG)
