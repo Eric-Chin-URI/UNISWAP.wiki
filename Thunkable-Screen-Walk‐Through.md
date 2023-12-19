@@ -16,11 +16,20 @@ New users' information is handled in the Sign-In Screen's ```sign up``` function
 
 # Create Profile Screen
 
+## Image 1:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ProfileCreate_img1.PNG)
 
+When the Create Profile Screen starts, the screen will show the terms and agreements before using the application. Once the user accepts and complete the account creation process a cloud variable will be created within the Real-Time Database at ```/Users/userID``` which an object is made based on the JSON representation of the backend schema.
+
+# Image 2:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ProfileCreate_img2.PNG)
 
+When the ```Create_Button``` is clicked on the user device, this function is ensure that all fields are completed before redirecting to the ```User Profile``` screen.
+
+#Image 3:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ProfileCreate_img3.PNG)
+The functions ```getDate``` and ```adjustNumLemgth``` are helper functions to adjust the date values in the Real-Time Database.
+
 
 # Take Photo Screen
 
