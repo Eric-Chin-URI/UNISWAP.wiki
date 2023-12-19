@@ -187,8 +187,9 @@ This block of code is handling with the user rejects an offer from the table. Th
 ## Image 13:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ResponseOffers_img13.PNG)
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ResponseOffers_img14.PNG)
+This block of code navigates the user to the ```Conversation Screen```
 
+## Image 14:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ResponseOffers_img15.PNG)
 
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ResponseOffers_img16.PNG)
