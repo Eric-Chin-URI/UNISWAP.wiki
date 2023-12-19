@@ -112,9 +112,15 @@ The function ```adjustNumLemgth``` is adjust the length of a number based on som
 
 # View Post Screen
 
+## Image 1:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ViewPost_img1.PNG)
 
+When the ```View Post``` screen ```Opens```, calls the function ```populateVP`` to populate all viewable posts. When the button ```VP_Btn_To-RO``` button is clicked on the screen, this redirects the user to the ```Response Offers``` screen.
+
+## Image 2:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ViewPost_img2.PNG)
+
+This block of code handles showing posts. The code is creating objects based on our backend schema to obtain values ```item_title```, ```username```, ```item_image```, and ```item_description```.
 
 # Response Offers Screen
 
