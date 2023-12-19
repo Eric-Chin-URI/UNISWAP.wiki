@@ -167,12 +167,24 @@ When the user refreshes the screen, a loading icon will appear on the screen. Th
 ## Image 9:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ResponseOffers_img9.PNG)
 
+This block of code is handling the refresh action of the screen. The block of code will delete the current loaded table and reload a new table of response offers.
+
+## Image 10:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ResponseOffers_img10.PNG)
 
+The function ```rejectedOffer``` is setting button colors with text values are certain locations within the screen's table.
+
+## Image 11:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ResponseOffers_img11.PNG)
 
+The function ```activatedOffer``` is setting button colors with text values are certain locations within the screen's table.
+
+## Image 12:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ResponseOffers_img12.PNG)
 
+This block of code is handling with the user rejects an offer from the table. The table is updated and the offer is rejected which the offer within the ```cloud_post_dir``` and the post is stored within the Real-Time Database.
+
+## Image 13:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ResponseOffers_img13.PNG)
 
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ResponseOffers_img14.PNG)
