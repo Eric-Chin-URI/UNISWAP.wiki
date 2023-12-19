@@ -172,3 +172,23 @@
 
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img22.PNG)
 
+# Trade Agreement
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeAgreement_img1.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeAgreement_img2.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeAgreement_img3.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeAgreement_img4.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeAgreement_img5.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeAgreement_img6.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeAgreement_img7.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeAgreement_img8.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeAgreement_img9.PNG)
+
