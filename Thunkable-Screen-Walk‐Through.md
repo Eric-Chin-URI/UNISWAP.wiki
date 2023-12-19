@@ -258,3 +258,23 @@
 
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/UserProfile_img10.PNG)
 
+# Settings Screen
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/SettingsScreen_img1.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/SettingsScreen_img2.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/SettingsScreen_img3.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/SettingsScreen_img4.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/SettingsScreen_img5.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/SettingsScreen_img6.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/SettingsScreen_img7.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/SettingsScreen_img8.PNG)
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/SettingsScreen_img9.PNG)
+
