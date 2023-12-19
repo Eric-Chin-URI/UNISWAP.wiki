@@ -124,22 +124,47 @@ This block of code handles showing posts. The code is creating objects based on 
 
 # Response Offers Screen
 
+## Image 1:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ResponseOffers_img1.PNG)
 
+Here is variables being initialized.
+
+## Image 2:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ResponseOffers_img2.PNG)
 
+If a user were to make an offer, when the button ```RO_Btn_Make-Offer``` sets the group and layout to be visible on the screen.
+
+## Image 3:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ResponseOffers_img3.PNG)
 
+When button ```RO_Btn_Confirm``` is ```clicked```, the block of code confirms where the offer field is not blank to confirm the offer. If the the text value field is blank and error will be displayed on the screen.
+
+## Image 4:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ResponseOffers_img4.PNG)
 
+If the user decides to cancel the offer, the layout ```RO_Layout_Make-Offer``` set to ```false``` makeing the offer layout not appear on the screen.
+
+## Image 5:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ResponseOffers_img5.PNG)
 
+When the screen opens during runtime, the screen will load all the applicable offers based on the user's current posted items. This is completed by calling function ```populateRO```.
+
+## Image 6:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ResponseOffers_img6.PNG)
 
+The function ```getDate``` is used to get the current time.
+
+## Image 7:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ResponseOffers_img7.PNG)
 
+The function ```adjustNumLemgth``` is adjust the length of a number based on some value parameter. The value from this function is returned to the ```getDate``` function.
+
+## Image 8:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ResponseOffers_img8.PNG)
 
+When the user refreshes the screen, a loading icon will appear on the screen. Then the block of code will iteration through the table of responses through the user's ```cloud_post_dir```
+
+## Image 9:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ResponseOffers_img9.PNG)
 
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ResponseOffers_img10.PNG)
