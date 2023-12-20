@@ -1,4 +1,7 @@
 # Sign-In/Sign-Out Screen
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/SignInScreen.PNG)
+
 ## Image 1:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/SignInScreen_img1.PNG)
 
@@ -15,6 +18,8 @@ The sign-in function block that handles the Google Firebase account verification
 New users' information is handled in the Sign-In Screen's ```sign up``` function. First, This function determines whether the ```password``` and ```confirm_password``` values are not the same, presenting an error through a label on the screen. But, if the password does match, the Firebase sign-up block is used with the parameters of the ```email_input``` and ```password```. Within the Firebase block, an error message will be presented on the screen if there is an error in Firebase when signing up. But, when the sign-up is successful, and the email is created, the email and password values will be stored on the device, and the user will be notified to verify their account via email. 
 
 # Create Profile Screen
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ProfileCreateScreen.PNG)
 
 ## Image 1:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ProfileCreate_img1.PNG)
@@ -33,6 +38,8 @@ The functions ```getDate``` and ```adjustNumLemgth``` are helper functions to ad
 
 
 # Take Photo Screen
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TakePhotoScreen.PNG)
 
 ## Image 1:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TakePhoto_img1.PNG)
@@ -81,6 +88,8 @@ The helper function ```update_index``` helps manage the current position within 
 
 # Add Description Screen
 
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/SddDescriptionScreen.PNG)
+
 ## Image 1:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/AddDescription_img1.PNG)
 
@@ -112,6 +121,8 @@ The function ```adjustNumLemgth``` is adjust the length of a number based on som
 
 # View Post Screen
 
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ViewPostScreen.PNG)
+
 ## Image 1:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ViewPost_img1.PNG)
 
@@ -123,6 +134,8 @@ When the ```View Post``` screen ```Opens```, calls the function ```populateVP`` 
 This block of code handles showing posts. The code is creating objects based on our backend schema to obtain values ```item_title```, ```username```, ```item_image```, and ```item_description```.
 
 # Response Offers Screen
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ResponseOffersScreen.PNG)
 
 ## Image 1:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ResponseOffers_img1.PNG)
@@ -210,6 +223,8 @@ This block of code creates a row within the response offer table of the users in
 The block of code handles making an offer between users. The function saves the values from user's input that is passed to ```add_offer_to_DV``` and the screen is refreshed.
 
 # Conversation Screen
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ConversationScreen.PNG)
 
 ## Image 1:
 
@@ -309,6 +324,8 @@ Given a number (usually a date component) and length, this function adds leading
 
 # Send Finalization Screen
 
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/FinalizationScreen.PNG)
+
 ![Variables](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/Finalization_img1.PNG)
 
 Initializes all variables that will store trading and loading information.
@@ -399,6 +416,8 @@ All information pertaining to this post and final offer request is stored in Fir
 
 # Trade Agreement Screen
 
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeAgreementScreen.PNG)
+
 ![When Trade Agreement Opens](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeAgreement_img1.PNG)
 
 When the Trade Agreement Screen opens, the meet location, meet date, meet time, sender username and receiver username are updated using the specified object containing trade info in Firebase. If the user who received the final trade request opens the screen, they see the Accept and Reject buttons. Otherwise, those buttons are hidden. 
@@ -439,6 +458,8 @@ Updates Firebase to move this trade from current trades to past trades.
 
 # Home Screen
 
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/HomeScreen.PNG)
+
 ## Image 1:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/HomeScreen_img1.PNG)
 
@@ -475,6 +496,8 @@ The function ```format_offers``` will return the number of offers for a specific
 The function formats the date and returns the concatenated value.
 
 # Trade Screen
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeScreen.PNG)
 
 ## Image 1:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/TradeScreen_img1.PNG)
@@ -513,6 +536,8 @@ This function will delete all current trades in the table and repopulate a newer
 
 # My Message Screen
 
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/MyMessagesScreen.PNG)
+
 ## Image 1:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/MyMessages_img1.PNG)
 
@@ -539,6 +564,8 @@ This function will be deleting all past trades from the current table. The funct
 The function ```openOrClosed``` determines whether a post is opened or closed of the JSON object's property value, ```success``` or ```rejected```.
 
 # User Profile Screen
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/ProfileScreen.PNG)
 
 ## Image 1: 
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/UserProfile_img1.PNG)
@@ -591,6 +618,8 @@ This block of code updates the header of the user profile screen. The user profi
 This function ```addUserPosts``` handles adding all user post from the Real-Time Database of the specific user. The posts are retrieved from the user's ```user_ID``` in a newer table to ensure all posts and values are the most up to date.
 
 # Settings Screen
+
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/SettingsScreen.PNG)
 
 ## Image 1: 
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/SettingsScreen_img1.PNG)
