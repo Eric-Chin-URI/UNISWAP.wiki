@@ -88,7 +88,7 @@ The helper function ```update_index``` helps manage the current position within 
 
 # Add Description Screen
 
-![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/SddDescriptionScreen.PNG)
+![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/AddDescriptionScreen.PNG)
 
 ## Image 1:
 ![](https://github.com/Eric-Chin-URI/UNISWAP/blob/main/src/Assets/AddDescription_img1.PNG)
